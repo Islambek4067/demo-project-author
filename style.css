@@ -1,0 +1,43 @@
+.left-bar{
+  position:absolute;
+  top: 0;
+  padding-left: 30px;
+  width: 230px;
+  background:white;
+  border-right: 2px solid black;
+  z-index: 20;
+  height: 100vh;
+  
+}
+.hide{
+  transform: translateX(-280px);
+}
+.hidden{
+  display: none !important;
+}
+
+@media  screen and (max-width:480px) {
+  *{
+    align-content: stretch;
+  }
+  .hidden{
+    display: flex !important;
+    padding: 5px;
+  }
+  .inputs{
+    flex-direction: column;
+  }
+  .main-inf{
+    width: auto !important;
+  }
+  .main-inf div{
+    width: auto !important;
+  }
+  .inf-author{
+    width: 100% !important;
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  
+}

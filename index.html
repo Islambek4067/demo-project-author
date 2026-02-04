@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="padding: 0;margin: 0;">
+  <header>
+    <div class="hidden" style=" display: flex;gap: 40px; align-items: center;margin-top: 10px;">
+    <div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Add Blogs</p>
+    </div>
+    <div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Blog Lists</p>
+    </div><div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Subcription</p>
+    </div>
+    </div>
+    <nav style=" padding: 0 20px; display: flex; align-items:  center;justify-content:space-between;border-bottom: 2px black solid;">
+      <h3 class="blogger-text" >Blogger</h3>
+      <div style="display: flex; align-items: center ; justify-content: space-between;width: 80%;">
+        <p>Admin Panel</p>
+        <div>
+          <div style="width: 20px ; height: 20px;background: #000; border-radius: 100%;"></div>
+          <div style="width: 20px; height: 20px;"></div>
+        </div>
+        <img width="40px" style="border-radius: 50%;" src="profilephoto.png" alt="">
+      </div>
+    </nav>
+  </header>
+  <section style="display: flex; justify-content: center; flex-direction: column; align-items: center;gap: 20px;">
+    <div style="margin-top: 20px;">
+      <div class="inputs" style="display: flex; align-items:  center; gap: 20px;">
+      <input class="name-input" style="height: 30px; border: 2px solid black;padding:0 5px;border-radius: 5px;width: 250px;"  type="text" placeholder="Author name">
+      <input class="blog-input" style="height: 30px; border: 2px solid black;padding:0 5px;border-radius: 5px;width: 250px;" type="text" placeholder="Text(Blog title)">
+      
+      <button class="add-btn" style="height: 30px;width: 50px;border: none; background: #000; color: white; border-radius: 5px;"
+      >Add</button>
+    </div>
+    <div style="display: flex;gap: 10px;align-items: center;margin-top: 10px;">
+      <button style="height: 30px;width: 50px;border: none; background: #000; color: white; border-radius: 5px;"
+      >Add</button><button style="height: 30px;width: 50px;border: 1px solid black; background:white;border-radius: 5px;"
+      >Clear</button>
+    </div>
+    <input type="file" class="image-input" style="margin-top: 20px;">
+    <h3>All blogs</h3>
+    <div class="main-inf" style="width: 650px;border: 1px black solid;padding: 5px;">
+      <div style="display: flex;border-bottom: 1px solid black;padding-bottom: 5px;">
+        <div style="width: 150px;font-size: 16px;display: flex; justify-content: center;">AUTHOR NAME</div>
+        <div style="width: 450px; display: flex; justify-content: center;">BLOG TITLE</div>
+        <div style="width: 100px;display: flex; justify-content: center;">DATE</div>
+        <div style="width: 100px;display: flex; justify-content: center;">ACTION</div>
+      </div>
+      
+
+      
+    </div>
+
+    </div>
+    
+  </section>
+  <div class="hide left-bar">
+    <div style=" display: flex; flex-direction:column;gap: 40px;">
+      <h2 style="font-weight:  bold;border-bottom: 2px black solid;padding-bottom: 10px; " class="reverse-text">Blogger</h2>
+    <div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Add Blogs</p>
+    </div>
+    <div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Blog Lists</p>
+    </div><div style="display: flex; align-items:  center; gap: 10px; height: 30px; border: 1px solid black;padding-top: 10px; padding-left: 10px;">
+      <p style="margin: 0; font-size: 25px; font-weight: bold;">+</p>
+      <p style="margin: 0;">Subcription</p>
+    </div>
+    </div>
+    
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
